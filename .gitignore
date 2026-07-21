@@ -1,0 +1,2 @@
+# Ignore all compiled DSA + Java files
+*.class
